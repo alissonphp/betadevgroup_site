@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="BETADEV — Plataformas seguras e acessíveis que modernizam o atendimento municipal e integram sistemas legados. Tecnologia GovTech para prefeituras e órgãos públicos." />
+  <meta name="theme-color" content="#0F3460" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="BETADEV — Transformação Digital para Governos Modernos" />
+  <meta property="og:description"
+    content="Desenvolvemos plataformas seguras e acessíveis que modernizam o atendimento municipal e integram sistemas legados." />
+  <meta property="og:type" content="website" />
+
+  <title>BETADEV — Transformação Digital para Governos Modernos</title>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Skip to main content (accessibility) -->
+  <a href="#main-content" class="skip-link">Ir para o conteúdo principal</a>
+
+  <!-- ═══════════════════════════════ HEADER ═══ -->
+  <header id="header" role="banner">
+    <div class="container">
+      <nav class="nav" role="navigation" aria-label="Navegação principal">
+
+        <!-- Logo -->
+        <a href="#" class="nav-logo" aria-label="BETADEV – Página inicial">
+          <img src="logo-blue.png" alt="BETADEV Logo" class="nav-logo-img" style="height: 180px; width: auto;" />
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <ul class="nav-links" role="list">
+          <li><a href="#solutions">Soluções</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#metodologia">Metodologia</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+
+        <!-- Desktop CTA -->
+        <div class="nav-actions">
+          <a href="#cta-final" class="btn btn-primary" id="nav-cta-btn">Agendar Demonstração</a>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu de navegação" aria-expanded="false"
+          aria-controls="nav-drawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </nav>
+
+      <!-- Mobile Drawer -->
+      <div class="nav-drawer" id="nav-drawer" aria-hidden="true" role="dialog" aria-label="Menu móvel">
+        <a href="#solutions" onclick="closeDrawer()">Soluções</a>
+        <a href="#diferenciais" onclick="closeDrawer()">Diferenciais</a>
+        <a href="#metodologia" onclick="closeDrawer()">Metodologia</a>
+        <a href="#faq" onclick="closeDrawer()">FAQ</a>
+        <a href="#cta-final" class="btn btn-primary" onclick="closeDrawer()" id="mobile-cta-btn">Agendar
+          Demonstração</a>
+      </div>
+    </div>
+  </header>
+
+
+  <main id="main-content">
+
+    <!-- ═══════════════════════════════ HERO ═══ -->
+    <section id="hero" aria-label="Transformação digital para governos modernos">
+      <div class="container">
+        <div class="hero-grid">
+
+          <!-- Text column -->
+          <div class="hero-content fade-in">
+            <div class="hero-badge" role="status" aria-label="Tecnologia GovTech">
+              Tecnologia GovTech
+            </div>
+            <h1>Transformação Digital para Governos <em>Modernos</em>.</h1>
+            <p class="hero-subtitle">
+              Desenvolvemos plataformas seguras e acessíveis que modernizam o atendimento municipal e integram sistemas
+              legados — com conformidade LGPD e suporte especializado.
+            </p>
+            <div class="hero-actions">
+              <a href="#cta-final" class="btn btn-primary" id="hero-primary-cta">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+                Agendar Demonstração
+              </a>
+              <a href="#solutions" class="btn btn-secondary" id="hero-secondary-cta">
+                Ver Soluções
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+              </a>
+            </div>
+
+            <!-- Mini stats -->
+            <div class="hero-stats" role="list" aria-label="Números BETADEV">
+              <div class="hero-stat-item" role="listitem">
+                <div class="hero-stat-number">99<span>.7%</span></div>
+                <div class="hero-stat-label">Uptime garantido</div>
+              </div>
+              <div class="hero-stat-item" role="listitem">
+                <div class="hero-stat-number">12<span>M+</span></div>
+                <div class="hero-stat-label">Atendimentos/ano</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Visual column -->
+          <div class="hero-visual fade-in fade-in-delay-2">
+            <!-- Floating cards -->
+            <div class="hero-float-card card-tl" aria-hidden="true">
+              <div class="icon">🛡️</div>
+              <div>
+                <div style="font-weight:700;color:#0F3460;font-size:.85rem;">LGPD Compliant</div>
+                <div style="font-size:.72rem;color:#6B7280;font-weight:400;">Criptografia End-to-End</div>
+              </div>
+            </div>
+
+            <div class="hero-img-wrapper">
+              <img src="hero-dashboard.png"
+                alt="Dashboard do Portal de Governança Municipal BETADEV mostrando métricas de atendimento, orçamento e uptime"
+                width="640" height="480" loading="eager" />
+            </div>
+
+            <div class="hero-float-card card-br" aria-hidden="true">
+              <div class="icon">✅</div>
+              <div>
+                <div style="font-weight:700;color:#059669;font-size:.85rem;">+98.7% Satisfação</div>
+                <div style="font-size:.72rem;color:#6B7280;font-weight:400;">Feedback dos cidadãos</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════ SOCIAL PROOF ═══ -->
+    <section id="social-proof" aria-label="Clientes e parceiros">
+      <div class="container">
+        <div class="social-proof-inner fade-in">
+          <p class="social-proof-label">Confiado por prefeituras e órgãos públicos inovadores</p>
+          <div class="logos-grid" role="list" aria-label="Logos de clientes">
+
+            <div class="logo-pill" role="listitem">
+              <span class="logo-icon" aria-hidden="true">🏛️</span>
+              <a href="https://emendasparlamentares.betadevgroup.com/transparencia/" target="_blank" rel="noopener noreferrer"
+                aria-label="Prefeitura de São José de Ribamar">Pref. São José de Ribamar</a>
+            </div>
+
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════ SOLUÇÕES ═══ -->
+    <section id="solutions" aria-labelledby="solutions-title">
+      <div class="container">
+        <header class="section-header fade-in">
+          <div class="section-label" aria-hidden="true">🗂️ Portfólio</div>
+          <h2 id="solutions-title">Nossas Soluções para a Gestão Pública</h2>
+          <p>Módulos integrados e escaláveis desenhados para a realidade das administrações municipais brasileiras.</p>
+        </header>
+
+        <div class="solutions-grid">
+
+          <!-- Card 1 -->
+          <article class="solution-card fade-in fade-in-delay-1" aria-label="Gestão e Finanças">
+            <div class="card-icon-wrapper" aria-hidden="true">🏛️</div>
+            <h3 class="card-title">Gestão e Finanças</h3>
+            <p class="card-subtitle">Modernize a arrecadação e o controle financeiro do município com portais
+              integrados.</p>
+            <ul class="card-list" role="list">
+              <li>Portal do Contribuinte</li>
+              <li>IPTU On-line e emissão de boletos</li>
+              <li>Nota Fiscal Eletrônica Municipal (NFS-e)</li>
+              <li>Módulo de dívida ativa e parcelamentos</li>
+              <li>Dashboard de arrecadação em tempo real</li>
+            </ul>
+            <a href="#cta-final" class="card-cta" id="card-cta-financas">
+              Saiba mais
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                aria-hidden="true">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </a>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="solution-card fade-in fade-in-delay-2" aria-label="Atendimento ao Cidadão">
+            <div class="card-icon-wrapper" aria-hidden="true">👥</div>
+            <h3 class="card-title">Atendimento ao Cidadão</h3>
+            <p class="card-subtitle">Reduza filas, melhore a satisfação e centralize todos os serviços em um único canal
+              digital.</p>
+            <ul class="card-list" role="list">
+              <li>Agendamento de consultas e serviços</li>
+              <li>Ouvidoria & canal de denúncias</li>
+              <li>Chatbot Municipal com IA</li>
+              <li>Central de atendimento omnichannel</li>
+              <li>App Cidadão (iOS + Android)</li>
+            </ul>
+            <a href="#cta-final" class="card-cta" id="card-cta-cidadao">
+              Saiba mais
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                aria-hidden="true">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </a>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="solution-card fade-in fade-in-delay-3" aria-label="Administração e Transparência">
+            <div class="card-icon-wrapper" aria-hidden="true">⚖️</div>
+            <h3 class="card-title">Administração e Transparência</h3>
+            <p class="card-subtitle">Cumpra a Lei de Transparência e modernize a gestão documental e jurídica da
+              prefeitura.</p>
+            <ul class="card-list" role="list">
+              <li>Diário Oficial Digital Eletrônico</li>
+              <li>Processo Judicial Eletrônico (PJe/PJd)</li>
+              <li>Portal das Secretarias integrado</li>
+              <li>Licitações e contratos digitais</li>
+              <li>Relatórios de transparência automáticos</li>
+            </ul>
+            <a href="#cta-final" class="card-cta" id="card-cta-transparencia">
+              Saiba mais
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                aria-hidden="true">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════ DIFERENCIAIS ═══ -->
+    <section id="diferenciais" aria-labelledby="diferenciais-title">
+      <div class="container">
+        <div class="diferenciais-inner">
+
+          <header class="diferenciais-header fade-in">
+            <div class="section-label" aria-hidden="true">⭐ Por que BETADEV</div>
+            <h2 id="diferenciais-title">Tecnologia de ponta com segurança de Estado</h2>
+            <p>Construímos cada solução com conformidade regulatória, acessibilidade e resiliência como pilares
+              inegociáveis.</p>
+          </header>
+
+          <div class="diferenciais-grid">
+
+            <!-- Diferencial 1 -->
+            <article class="diferencial-card fade-in fade-in-delay-1" aria-label="LGPD e Segurança">
+              <div class="diferencial-icon" aria-hidden="true">🛡️</div>
+              <h3>LGPD &amp; Segurança</h3>
+              <p>Infraestrutura projetada com privacidade by design, certificações internacionais e controle de acesso
+                granular por perfil.</p>
+              <div class="diferencial-tags" role="list" aria-label="Tecnologias de segurança">
+                <span class="tag" role="listitem">Criptografia AES-256</span>
+                <span class="tag" role="listitem">SOC 2 Type II</span>
+                <span class="tag" role="listitem">MFA/SSO</span>
+                <span class="tag" role="listitem">Pen Test Contínuo</span>
+              </div>
+            </article>
+
+            <!-- Diferencial 2 -->
+            <article class="diferencial-card fade-in fade-in-delay-2" aria-label="Acessibilidade Digital">
+              <div class="diferencial-icon" aria-hidden="true">♿</div>
+              <h3>Acessibilidade Digital</h3>
+              <p>Todos os nossos portais atendem ao padrão WCAG 2.1 AA, garantindo acesso igualitário para todos os
+                cidadãos, incluindo pessoas com deficiência.</p>
+              <div class="diferencial-tags" role="list" aria-label="Padrões de acessibilidade">
+                <span class="tag" role="listitem">WCAG 2.1 AA</span>
+                <span class="tag" role="listitem">eMAG 3.1</span>
+                <span class="tag" role="listitem">Leitores de tela</span>
+                <span class="tag" role="listitem">Alto contraste</span>
+              </div>
+            </article>
+
+            <!-- Diferencial 3 -->
+            <article class="diferencial-card fade-in fade-in-delay-3" aria-label="Arquitetura e Performance">
+              <div class="diferencial-icon" aria-hidden="true">⚙️</div>
+              <h3>Arquitetura &amp; Performance</h3>
+              <p>Infraestrutura em cloud soberana brasileira (RNP/Gov.br), escalável horizontalmente e com SLA de alta
+                disponibilidade.</p>
+              <div class="diferencial-tags" role="list" aria-label="Tecnologias de infraestrutura">
+                <span class="tag" role="listitem">Cloud Soberana BR</span>
+                <span class="tag" role="listitem">Uptime 99,7%</span>
+                <span class="tag" role="listitem">Kubernetes</span>
+                <span class="tag" role="listitem">Monitoramento 24/7</span>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════ METODOLOGIA ═══ -->
+    <section id="metodologia" aria-labelledby="metodologia-title">
+      <div class="container">
+        <div class="metodologia-grid">
+
+          <!-- Visual side -->
+          <div class="metodologia-visual fade-in">
+            <div class="metodologia-img-wrapper" aria-hidden="true">
+              <div class="metodologia-illustration">
+                <span class="big-icon">🏗️</span>
+                <p>Implantação estruturada, da discovery à operação plena</p>
+              </div>
+            </div>
+            <div class="metodologia-badge" aria-label="Média de 90 dias para implantação">
+              <span class="num">90</span>
+              <span class="lbl">dias para<br>go-live</span>
+            </div>
+          </div>
+
+          <!-- Content side -->
+          <div class="metodologia-content fade-in fade-in-delay-2">
+            <div class="section-label" aria-hidden="true">🔄 Nossa Metodologia</div>
+            <h2 id="metodologia-title">Como implantamos o futuro na sua cidade</h2>
+            <p class="lead">
+              Na BETADEV, acreditamos que tecnologia sem implantação cuidadosa é promessa vazia. Nosso método em 4
+              etapas garante que cada prefeitura tenha uma jornada estruturada, com transferência de conhecimento e
+              suporte continuado.
+            </p>
+
+            <ol class="steps-flow" aria-label="Etapas de implantação">
+
+              <li class="step-item">
+                <div class="step-num" aria-hidden="true">1</div>
+                <div class="step-body">
+                  <div class="step-name">Discovery e Diagnóstico</div>
+                  <div class="step-desc">Mapeamos processos, sistemas legados e necessidades específicas do município
+                    antes de qualquer linha de código.</div>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-num" aria-hidden="true">2</div>
+                <div class="step-body">
+                  <div class="step-name">Parametrização e Configuração</div>
+                  <div class="step-desc">Adaptamos a plataforma à legislação municipal, tabelas tributárias, fluxos e
+                    identidade visual da prefeitura.</div>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-num" aria-hidden="true">3</div>
+                <div class="step-body">
+                  <div class="step-name">Integração de Sistemas</div>
+                  <div class="step-desc">Conectamos via APIs seguras aos sistemas legados (contabilidade, RH, nota
+                    fiscal) sem descontinuar operações críticas.</div>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-num" aria-hidden="true">4</div>
+                <div class="step-body">
+                  <div class="step-name">Treinamento e Suporte Continuado</div>
+                  <div class="step-desc">Capacitamos equipes internas e oferecemos SLA de suporte técnico dedicado com
+                    gerente de conta GovTech.</div>
+                </div>
+              </li>
+
+            </ol>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════ FAQ ═══ -->
+    <section id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <header class="section-header fade-in">
+          <div class="section-label" aria-hidden="true">❓ FAQ</div>
+          <h2 id="faq-title">Dúvidas Frequentes</h2>
+          <p>Respondemos as principais questões que gestores públicos têm antes de contratar nossas soluções.</p>
+        </header>
+
+        <div class="faq-wrapper" role="list">
+
+          <!-- FAQ 1 -->
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" id="faq-q1" aria-expanded="false" aria-controls="faq-a1"
+              onclick="toggleFaq(this)">
+              <span>Como a BETADEV pode ser contratada por dispensa de licitação ou pregão eletrônico?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1">
+              <div class="faq-answer-inner">
+                A BETADEV está registrada no Portal de Compras Governamentais (Comprasnet) e possui cadastro ativo no
+                SICAF. Nossas soluções podem ser contratadas via <strong>Pregão Eletrônico</strong> (Lei 14.133/2021),
+                <strong>Dispensa de Licitação</strong> para valores dentro dos limites legais, ou por meio de
+                <strong>Atas de Registro de Preço</strong> já homologadas em outros municípios. Nossa equipe jurídica
+                especializada auxilia no processo de instrução processual sem custo adicional.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" id="faq-q2" aria-expanded="false" aria-controls="faq-a2"
+              onclick="toggleFaq(this)">
+              <span>É possível integrar com os sistemas legados já em uso na prefeitura (ex: Betha, Govbr,
+                TOTVS)?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faq-a2" role="region" aria-labelledby="faq-q2">
+              <div class="faq-answer-inner">
+                Sim. Nossa camada de integração utiliza <strong>APIs RESTful, conectores SOAP e adaptadores de banco de
+                  dados</strong> para garantir interoperabilidade com os principais ERPs municipais do mercado —
+                incluindo Betha Sistemas, TOTVS Educação, Govbr e sistemas de nota fiscal municipal. O processo de
+                integração é mapeado durante a fase de Discovery e não exige migração ou descontinuidade dos sistemas
+                atuais durante a transição.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" id="faq-q3" aria-expanded="false" aria-controls="faq-a3"
+              onclick="toggleFaq(this)">
+              <span>Qual é o modelo de suporte técnico e quais são os SLAs oferecidos?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faq-a3" role="region" aria-labelledby="faq-q3">
+              <div class="faq-answer-inner">
+                Oferecemos três níveis de suporte: <strong>Standard</strong> (horário comercial, ticket em até 8h),
+                <strong>Professional</strong> (12×5, resposta em até 4h) e <strong>Enterprise</strong> (24×7, resposta
+                em até 1h com gerente de conta dedicado). Todos os planos incluem monitoramento proativo de
+                infraestrutura, atualizações de segurança automáticas, acesso ao portal de chamados e relatórios mensais
+                de disponibilidade. Nosso SLA de uptime contratual é de <strong>99,7%</strong>, com penalidades
+                previstas em caso de descumprimento.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════ CTA FINAL ═══════ -->
+    <section id="cta-final" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-wrapper fade-in">
+          <div class="section-label" aria-hidden="true">🚀 Próximos passos</div>
+          <h2 id="cta-title">Pronto para acelerar a transformação digital da sua cidade?</h2>
+          <p>Agende uma demonstração gratuita e personalizada. Nossos consultores GovTech vão entender o seu contexto e
+            apresentar as soluções certas para o seu município.</p>
+          <div class="cta-actions">
+            <a href="https://wa.me/5598985367496?text=Ol%C3%A1%21%20Gostaria%20de%20falar%20com%20um%20consultor%20da%20BETADEV."
+              class="btn btn-primary btn-large" id="cta-final-btn" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              </svg>
+              Falar com um Consultor
+            </a>
+            <a href="tel:+5598985367496" class="btn btn-ghost-white" id="cta-phone-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12.7 19.79 19.79 0 0 1 1.6 4.1 2 2 0 0 1 3.59 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l1.97-1.97a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              (98) 9 8536-7496
+            </a>
+          </div>
+
+          <!-- Trust builders -->
+          <div class="cta-trust" role="list" aria-label="Garantias BETADEV">
+            <div class="cta-trust-item" role="listitem">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Demo sem compromisso
+            </div>
+            <div class="cta-trust-item" role="listitem">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Proposta em 48 horas
+            </div>
+            <div class="cta-trust-item" role="listitem">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Consultoria GovTech especializada
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ═══════════════════════════ FOOTER ═══════ -->
+  <footer id="footer" role="contentinfo" aria-label="Rodapé BETADEV">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <!-- Brand column -->
+        <div class="footer-brand">
+          <a href="#" class="footer-logo" aria-label="BETADEV – Página inicial">
+            <img src="logo-white.png" alt="BETADEV Logo" class="footer-logo-img" style="height: 56px; width: auto;" />
+          </a>
+          <p>Plataformas GovTech que modernizam a gestão pública municipal com segurança, acessibilidade e conformidade
+            regulatória.</p>
+          <address class="footer-contact">
+            <a href="mailto:contato@betadevgroup.com">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              contato@betadevgroup.com
+            </a>
+            <a href="tel:+5598985367496">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12.7 19.79 19.79 0 0 1 1.6 4.1 2 2 0 0 1 3.59 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l1.97-1.97a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              (98) 9 8536-7496
+            </a>
+          </address>
+        </div>
+
+        <!-- Soluções -->
+        <nav class="footer-col" aria-label="Links de soluções">
+          <h4>Soluções</h4>
+          <ul role="list">
+            <li><a href="#solutions">Gestão e Finanças</a></li>
+            <li><a href="#solutions">Atendimento ao Cidadão</a></li>
+            <li><a href="#solutions">Administração e Transparência</a></li>
+            <li><a href="#cta-final">Portal do Contribuinte</a></li>
+            <li><a href="#cta-final">App Cidadão</a></li>
+          </ul>
+        </nav>
+
+        <!-- Empresa -->
+        <nav class="footer-col" aria-label="Links sobre a empresa">
+          <h4>Empresa</h4>
+          <ul role="list">
+            <li><a href="#metodologia">Nossa Metodologia</a></li>
+            <li><a href="#diferenciais">Diferenciais</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#cta-final">Blog GovTech</a></li>
+            <li><a href="#cta-final">Casos de Sucesso</a></li>
+          </ul>
+        </nav>
+
+        <!-- Conformidade -->
+        <nav class="footer-col" aria-label="Links de conformidade e legal">
+          <h4>Conformidade</h4>
+          <ul role="list">
+            <li><a href="#cta-final">LGPD &amp; Privacidade</a></li>
+            <li><a href="#cta-final">Termos de Uso</a></li>
+            <li><a href="#cta-final">Segurança</a></li>
+            <li><a href="#cta-final">Acessibilidade</a></li>
+            <li><a href="#cta-final">Comprasnet / SICAF</a></li>
+          </ul>
+        </nav>
+
+      </div>
+
+      <!-- Footer bottom bar -->
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 BETADEV. Todos os direitos reservados.</p>
+        <div class="footer-badges">
+          <span class="badge-access">
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              aria-hidden="true">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+            WCAG 2.1 AA
+          </span>
+          <span class="badge-access">
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              aria-hidden="true">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+            LGPD Compliant
+          </span>
+        </div>
+        <div class="footer-legal">
+          <a href="#cta-final">Política de Privacidade</a>
+          <a href="#cta-final">Termos de Uso</a>
+          <a href="#cta-final">Cookies</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ═══════════════════ WHATSAPP FLUTUANTE ═══ -->
+  <a href="https://wa.me/5598985367496?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20da%20BETADEV."
+    class="whatsapp-float" target="_blank" rel="noopener noreferrer"
+    aria-label="Fale conosco pelo WhatsApp">
+    <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
